@@ -10,6 +10,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
+          - mc: "26.1.2"
+            fabric: "0.154.0+26.1.2"
+            range: ">=26.1 <26.2"
           - mc: "26.2"
             fabric: "0.161.2+26.2"
             range: ">=26.2 <26.3"
